@@ -1,6 +1,6 @@
 # Elemental Knights
 
-> Elemental Knights é um RPG de estratégia para Android, gratuito, com batalhas em tempo real e visual em pixel art. Desenvolvido pela IronTyro (Brasil). Disponível em português e inglês. Lançamento na Google Play a caminho; testes abertos pelo Instagram @elementalknights.
+> Elemental Knights é um RPG de estratégia para Android, gratuito, com batalhas em tempo real e visual em pixel art. Desenvolvido pela IronTyro (Brasil). Disponível em português e inglês. Está no teste fechado da Google Play, aberto a quem quiser jogar: entrar no grupo https://groups.google.com/g/elemental-knights-testadores com o Gmail da Play Store, tocar em "Tornar-se testador" em https://play.google.com/apps/testing/com.irontyro.elementalknights e instalar pela Google Play.
 
 ## O jogo
 - 4 Classes, escolhidas uma vez: Cavaleiro (Vida e Defesa), Arqueiro (Velocidade e Precisão), Maga (dano) e Ladra (Evasão).
@@ -10,12 +10,15 @@
 - Batalha: barra ATB (azul) enche conforme a Velocidade; o herói usa a primeira habilidade da Fila (3 lugares) ou um Ataque Básico.
 - Modos: Modo História (4 Capítulos com Chefes; o Capítulo 4, na Floresta Densa, termina no Ent Ancestral, Nível 20), Jornada Aleatória, Torre (reinicia a cada 15 dias) e Dungeon (tabuleiro de dados com 60 casas, reinicia toda semana).
 - Mapas de Entherya: Arredores do Reino, Floresta Densa, Ruínas no Deserto, Praia Leste, Floresta de Pinheiros na Neve, Fábrica Abandonada, Mina de Metal Magnetizado. Cada mapa dá +10% de dano a dois Elementos.
-- Progressão: Nível e Pontos de atributo, Maestria por Elemento, equipamentos de Básico a Mítico (Forja da Yelena, Combinação, Mercado entre jogadores).
+- Progressão: Nível e Pontos de atributo, Maestria por Elemento, equipamentos de Básico a Mítico (Forja da Yelena, Combinação, Mercado entre jogadores). Cada raridade pede um Nível mínimo: Comum 8, Incomum 18, Raro 30, Heroico 45, Épico 65, Lendário 85, Mítico 100.
+- Sets por Elemento: além do equipamento Geral, um set salvo para cada Elemento; antes da luta o jogador escolhe qual usar. Ao tocar numa peça, cada bônus é comparado com a equipada (▲ ▼ + −).
+- Refazer combinação: se a peça da Combinação não agradou, dá para trocá-la uma vez por outra da mesma raridade assistindo um anúncio.
 - Tier de equipamento (0 a 5): cada Tier aumenta o atributo principal num valor sorteado e pode oferecer outro atributo secundário; nos Tiers 4 e 5 sobe o Poder Elemental. Custa Prata, Massa Elemental (vem de reciclar peças e dos Chefes) e materiais.
 - Caldeirão do Yarik, o Alquimista: Elixires de Maestria Pequenos, Médios e Grandes, um por vez.
 - Login Diário da Rainha Elysiana: um prêmio por dia de login, em sequência; o 7º é o Grande Prêmio. Também há Missões Diárias com o Baú do dia.
-- Trilha sonora original: música própria para cada tela, batalha, Chefe e diálogo.
-- Bestiário com 61 criaturas que aparecem como silhueta até serem enfrentadas.
+- Trilha sonora original: música própria para cada tela, mapa, batalha, Chefe, Torre e Dungeon, além de sons para cada habilidade.
+- Tamanho do texto ajustável (Pequeno, Médio, Grande).
+- Bestiário com 62 criaturas que aparecem como silhueta até serem enfrentadas.
 
 ## Links
 - Site oficial: https://elementalknights.com.br/
@@ -29,7 +32,8 @@
 - Raio: https://elementalknights.com.br/elementos/raio.html
 - Água: https://elementalknights.com.br/elementos/agua.html
 - Versão completa para IA (todas as habilidades): https://elementalknights.com.br/llms-full.txt
-- Instagram (novidades e testes): https://www.instagram.com/elementalknights/
+- Google Play: https://play.google.com/store/apps/details?id=com.irontyro.elementalknights
+- Instagram (novidades): https://www.instagram.com/elementalknights/
 - Contato: irontyro.games@gmail.com
 
 # Os seis Elementos em detalhe
@@ -83,7 +87,7 @@ Cada Elemento tem 6 Passivas e de 7 a 8 Ativas (uma delas a Ultimate). Na Estrat
 - Ultimate: Prioridade Absoluta — Por 12 s: cada Paralisia que você aplicar avança 12% da sua Barra de Ação (até 1 vez por segundo); Recarga: 16 s
 - Passivas: Relâmpago (Seus ataques ganham 15% de chance de aplicar 1 Intensidade de Paralisia; Inimigos com Paralisia 4 ou mais perdem 20% de Velocidade) | Agilidade Elétrica (+15% de Velocidade para cada inimigo vivo (máx. +45%)) | Magnetismo (No início da batalha, troca de lugar o primeiro e o último inimigo) | Corrente Elétrica (+5% de Velocidade para cada Intensidade de Paralisia, somando todos os inimigos (máx. +40%); Se essa soma chegar a 3 ou mais: +30% de Ataque) | Carga Elétrica (A cada 3 Paralisias que você aplicar: uma descarga causa 50% do Ataque em todos os inimigos) | Campo Eletrostático (Inimigo com Paralisia que atacar você ganha +1 Intensidade de Paralisia)
 - Ativas: Piso Energizado (Causa 80% do Ataque em todos os inimigos e reduz a Velocidade deles em 10% por 12 s; Você ganha +3% de Velocidade por inimigo atingido, pelo mesmo tempo; Recarga: 8 s) | Campo Instável (Por 10 s, a cada 2 s, ganha um bônus aleatório: +5% de Esquiva, +3% de Velocidade ou +15% de chance de Paralisia; Os bônus acumulam e somem todos ao final; Recarga: 12 s) | Choque Interno (Você sofre dano igual a 10% do seu Ataque; Remove até 3 Intensidades de efeitos negativos de você; +5% de Velocidade por 8 s para cada Intensidade removida; Recarga: 10 s) | Corrente em Cadeia (Atinge até 3 inimigos em sequência: 145%, 113% e 80% do Ataque; Aplica Paralisia em todos os atingidos (garantida); Recarga: 11 s) | Tempestade Estática (Por 10 s, todos os inimigos: -5% de Velocidade; Cada ataque que eles receberem tem 38% de chance de aplicar 1 Intensidade de Paralisia; Recarga: 6 s) | Descarga Concentrada (Causa 290% do Ataque em 1 inimigo, +16% para cada Intensidade de Paralisia dele; Depois, consome toda a Paralisia do alvo; Recarga: 8 s) | Interferência Magnética (O inimigo com a Barra de Ação mais baixa perde 20% dela; Depois, todos os inimigos ficam com a Barra igual à dele; Recarga: 14 s)
-- Monstros: Titã da Tempestade, Lince Tempestuoso, Elemental de Raio (Chefe 3-2), Escorpião Voltaico, Morcego Estático (Chefe 1-4), Esqueleto Eletrocutado, Rato Estático, Capivara Elétrica Filhote
+- Monstros: Titã da Tempestade, Capivara Adulta Raivosa, Lince Tempestuoso, Elemental de Raio (Chefe 3-2), Escorpião Voltaico, Morcego Estático (Chefe 1-4), Esqueleto Eletrocutado, Rato Estático, Capivara Elétrica Filhote
 
 ## Água — https://elementalknights.com.br/elementos/agua.html
 - Vence: Fogo. Perde para: Raio. Efeito: Lentidão (Intensidade I a V) — Reduz a Velocidade: a Barra ATB do alvo enche mais devagar. Nos níveis altos, também reduz a Evasão.
