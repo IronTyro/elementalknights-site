@@ -8,7 +8,7 @@
 - Cada Elemento tem um efeito especial com intensidade I–V: Queimadura (Fogo), Congelamento (Gelo), Envenenamento (Natureza), Abalo (Terra), Paralisia (Raio), Lentidão (Água).
 - Estratégia Elemental: para o Elemento escolhido, 2 Passivas e 3 Ativas (incluindo a Ultimate).
 - Batalha: barra ATB (azul) enche conforme a Velocidade; o herói usa a primeira habilidade da Fila (3 lugares) ou um Ataque Básico.
-- Modos: Modo História (4 Capítulos com Chefes; o Capítulo 4, na Floresta Densa, termina no Ent Ancestral, Nível 20), Jornada Aleatória, Torre (reinicia a cada 15 dias) e Dungeon (tabuleiro de dados com 60 casas, reinicia toda semana). Na Torre e na Dungeon, cada ciclo é de um Herói (o da primeira jogada); o botão Trocar Herói troca com um anúncio.
+- Modos: Modo História (4 Capítulos com Chefes; o Capítulo 4, na Floresta Densa, termina no Ent Ancestral, Nível 20, de Natureza: Gelo tem Vantagem contra ele), Jornada Aleatória, Torre (reinicia a cada 15 dias) e Dungeon (tabuleiro de dados com 60 casas, reinicia toda semana). Na Torre e na Dungeon, cada ciclo é de um Herói (o da primeira jogada); o botão Trocar Herói troca com um anúncio.
 - Baú da Dungeon: casas de Prêmio enchem o Baú e casas de Perda tiram dele (nunca abaixo de zero); o Baú mostra de que casa veio cada coisa e abre no fim do ciclo, ou antes com um anúncio.
 - Inventário com a aba Equipados (o que cada Herói veste e os Sets de cada Elemento) e Mochila de 30 espaços grátis, ampliável até 60 com Ouro.
 - Batalhas 2x: na Base, um anúncio libera 1 hora de batalhas em velocidade dupla (botão 2X na luta).
