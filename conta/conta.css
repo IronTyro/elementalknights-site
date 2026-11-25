@@ -74,6 +74,22 @@
 .sec { font: 700 22px/1.2 var(--display); margin: 40px 0 14px; }
 .sec::after { display: none; }
 
+.heroes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+@media (max-width: 680px) { .heroes { grid-template-columns: repeat(2, 1fr); } }
+.h-card {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 8px 14px;
+  background: #120d1ccc; border: 1px solid var(--rule); border-radius: 12px; color: inherit; font: inherit; cursor: pointer;
+  transition: border-color .2s, transform .2s;
+}
+.h-card img { width: 96px; height: 96px; object-fit: contain; }
+.h-card:hover:not(:disabled), .h-card:focus-visible { border-color: var(--gold); transform: translateY(-2px); }
+.h-card[aria-pressed="true"] { border-color: var(--gold-hi); box-shadow: 0 0 0 1px var(--gold-hi) inset; }
+.h-card.unused { opacity: .45; cursor: default; }
+.h-name { font: 700 16px/1.2 var(--display); color: var(--gold-hi); }
+.h-lvl { font-weight: 700; font-variant-numeric: tabular-nums; }
+.h-rank { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.h-tag { position: absolute; top: 8px; right: 8px; font-size: 11px; font-weight: 700; color: #1a1206; background: var(--gold-hi); border-radius: 99px; padding: 1px 8px; }
+
 .mastery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 @media (max-width: 860px) { .mastery { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) { .mastery { grid-template-columns: 1fr; } }

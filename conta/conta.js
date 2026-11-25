@@ -11,10 +11,10 @@ const GOOGLE_CLIENT_ID = "1046669443617-dp79j8l4mn0dpdq82fjc59o7cac9l7j7.apps.go
 const API = "https://elementalknights-production.up.railway.app/web";
 
 const CLASSES = [
-  { name: "Cavaleiro", bust: "cavaleiro" },
-  { name: "Arqueiro", bust: "arqueiro" },
-  { name: "Maga", bust: "maga" },
-  { name: "Ladra", bust: "ladra" },
+  { name: "Cavaleiro", bust: "cavaleiro", of: "do" },
+  { name: "Arqueiro", bust: "arqueiro", of: "do" },
+  { name: "Maga", bust: "maga", of: "da" },
+  { name: "Ladra", bust: "ladra", of: "da" },
 ];
 const ELEMENTS = {
   FIRE: { name: "Fogo", gem: "fogo", color: "#ff6a3d" },
@@ -95,26 +95,74 @@ async function loadProfile() {
   window.scrollTo(0, 0);
 }
 
-function render(p) {
-  const cls = p.characterClass !== null && CLASSES[p.characterClass] ? CLASSES[p.characterClass] : null;
-  $("p-class").textContent = cls ? cls.name : "Classe ainda não escolhida";
-  $("p-name").textContent = p.name;
+// Cabeçalho (busto, Classe, Nível, ranking) e peças de UM Herói.
+function showHero(h, name) {
+  const cls = h.characterClass !== null && CLASSES[h.characterClass] ? CLASSES[h.characterClass] : null;
+  $("p-class").textContent = cls ? (h.active ? `${cls.name} · Herói ativo` : cls.name) : "Classe ainda não escolhida";
+  $("p-name").textContent = name;
   const bust = $("p-bust");
+  const head = document.querySelector(".hero-head");
   if (cls) {
     bust.src = `../img/busto_${cls.bust}_serio.webp`;
     bust.alt = cls.name;
-    const head = document.querySelector(".hero-head");
     head.onmouseenter = () => (bust.src = `../img/busto_${cls.bust}_alegre.webp`);
     head.onmouseleave = () => (bust.src = `../img/busto_${cls.bust}_serio.webp`);
   } else {
     bust.removeAttribute("src");
+    head.onmouseenter = head.onmouseleave = null;
   }
-  $("p-since").textContent = `Aventureiro desde ${new Date(p.since).toLocaleDateString("pt-BR", { month: "long", year: "numeric" })}`;
-  $("p-level").textContent = p.level;
-  $("p-rank").textContent = `#${fmt(p.levelRank)} no Ranking`;
-  const pct = p.xpToNext > 0 ? Math.min(100, (p.currentXp / p.xpToNext) * 100) : 100;
+  $("p-level").textContent = h.level;
+  $("p-rank").textContent = `#${fmt(h.levelRank)} no Ranking`;
+  const pct = h.xpToNext > 0 ? Math.min(100, (h.currentXp / h.xpToNext) * 100) : 100;
   $("p-xpbar").style.width = `${pct}%`;
-  $("p-xp").textContent = `${fmt(p.currentXp)} / ${fmt(p.xpToNext)} XP para o próximo Nível`;
+  $("p-xp").textContent = `${fmt(h.currentXp)} / ${fmt(h.xpToNext)} XP para o próximo Nível`;
+  $("p-gear-title").textContent = cls ? `Equipamento ${cls.of} ${cls.name}` : "Equipamento";
+  renderGear(h.equipped || []);
+}
+
+// Os 4 Heróis da conta; tocar num mostra o Nível e as peças dele. Herói
+// que ainda não foi usado aparece apagado.
+function renderHeroes(p) {
+  const box = $("p-heroes");
+  box.replaceChildren();
+  const heroes = Array.isArray(p.heroes) ? p.heroes : [];
+  $("p-heroes-sec").hidden = heroes.length === 0;
+  if (heroes.length === 0) {
+    showHero({ ...p, active: false }, p.name);
+    return;
+  }
+  const buttons = [];
+  const select = (h, btn) => {
+    for (const b of buttons) b.setAttribute("aria-pressed", String(b === btn));
+    showHero(h, p.name);
+  };
+  CLASSES.forEach((c, i) => {
+    const h = heroes.find((x) => x.characterClass === i);
+    const btn = el("button", "h-card");
+    btn.type = "button";
+    const img = el("img");
+    img.src = `../img/busto_${c.bust}_serio.webp`;
+    img.alt = "";
+    btn.append(img, el("span", "h-name", c.name));
+    if (h) {
+      btn.append(el("span", "h-lvl", `Nv ${h.level}`), el("span", "h-rank", `#${fmt(h.levelRank)}`));
+      if (h.active) btn.append(el("span", "h-tag", "Ativo"));
+      btn.addEventListener("click", () => select(h, btn));
+    } else {
+      btn.disabled = true;
+      btn.classList.add("unused");
+      btn.append(el("span", "h-lvl", "Ainda não jogou"));
+    }
+    buttons.push(btn);
+    box.append(btn);
+  });
+  const active = heroes.find((h) => h.active) || heroes[0];
+  select(active, buttons[active.characterClass]);
+}
+
+function render(p) {
+  $("p-since").textContent = `Aventureiro desde ${new Date(p.since).toLocaleDateString("pt-BR", { month: "long", year: "numeric" })}`;
+  renderHeroes(p);
 
   const m = $("p-mastery");
   m.replaceChildren();
@@ -157,11 +205,13 @@ function render(p) {
     t.append(el("b", "", fmt(value)), el("span", "", label));
     st.append(t);
   }
+}
 
+function renderGear(equipped) {
   const g = $("p-gear");
   g.replaceChildren();
-  if (!p.equipped.length) g.append(el("p", "muted", "Nenhum equipamento vestido."));
-  for (const it of p.equipped) {
+  if (!equipped.length) g.append(el("p", "muted", "Nenhum equipamento vestido."));
+  for (const it of equipped) {
     const r = RARITIES[it.rarity] || RARITIES[0];
     const row = el("div", "g-row");
     row.style.setProperty("--r", r.color);
