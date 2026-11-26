@@ -23,7 +23,7 @@
  */
 (function () {
   "use strict";
-  var GA_ID = "";
+  var GA_ID = "G-E24W9GQD96";
   if (!GA_ID) return;
 
   var KEY = "ek_consent";
