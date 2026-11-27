@@ -135,7 +135,7 @@
     "name": "Quais modos de jogo existem?",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "Modo História (quatro Capítulos com Chefes), Jornada Aleatória, Torre (andares cada vez mais difíceis, que recomeçam a cada 15 dias) e Dungeon (um tabuleiro de dados com 60 casas que recomeça toda semana)."
+     "text": "Modo História (cinco Capítulos com Chefes, escolhidos no Mapa de Entherya), Jornada Aleatória, Torre (andares cada vez mais difíceis, que recomeçam a cada 15 dias), Batalha de Time (fases em que você reveza os quatro Heróis) e Dungeon (um tabuleiro de dados com 60 casas que recomeça toda semana)."
     }
    },
    {
@@ -340,8 +340,8 @@
         <article class="realm"><img src="img/mapa_ruinasdeserto.webp" alt="Ruínas no Deserto" loading="lazy"><div class="realm-body"><h3>Ruínas no Deserto</h3><p class="pair"><img src="img/gema_terra.webp" alt="">Terra <img src="img/gema_fogo.webp" alt="">Fogo</p></div></article>
         <article class="realm"><img src="img/mapa_praialeste.webp" alt="Praia Leste" loading="lazy"><div class="realm-body"><h3>Praia Leste</h3><p class="pair"><img src="img/gema_agua.webp" alt="">Água <img src="img/gema_fogo.webp" alt="">Fogo</p></div></article>
         <article class="realm"><img src="img/mapa_florestapinheirosnaneve.webp" alt="Floresta de Pinheiros na Neve" loading="lazy"><div class="realm-body"><h3>Pinheiros na Neve</h3><p class="pair"><img src="img/gema_gelo.webp" alt="">Gelo <img src="img/gema_terra.webp" alt="">Terra</p></div></article>
-        <article class="realm"><img src="img/mapa_fabricaabandonada.webp" alt="Fábrica Abandonada" loading="lazy"><div class="realm-body"><h3>Fábrica Abandonada</h3><p class="pair"><img src="img/gema_raio.webp" alt="">Raio <img src="img/gema_fogo.webp" alt="">Fogo</p></div></article>
-        <article class="realm realm-new"><img src="img/mapa_florestadensa.webp" alt="Floresta Densa" loading="lazy"><div class="realm-body"><span class="tag">Capítulo 4</span><h3>Floresta Densa</h3><p class="pair"><img src="img/gema_natureza.webp" alt="">Natureza <img src="img/gema_agua.webp" alt="">Água</p></div></article>
+        <article class="realm realm-new"><img src="img/mapa_fabricaabandonada.webp" alt="Fábrica Abandonada" loading="lazy"><div class="realm-body"><span class="tag">Capítulo 5</span><h3>Fábrica Abandonada</h3><p class="pair"><img src="img/gema_raio.webp" alt="">Raio <img src="img/gema_fogo.webp" alt="">Fogo</p></div></article>
+        <article class="realm"><img src="img/mapa_florestadensa.webp" alt="Floresta Densa" loading="lazy"><div class="realm-body"><span class="tag">Capítulo 4</span><h3>Floresta Densa</h3><p class="pair"><img src="img/gema_natureza.webp" alt="">Natureza <img src="img/gema_agua.webp" alt="">Água</p></div></article>
       </div>
     </div>
   </section>
@@ -350,6 +350,26 @@
     <div class="wrap">
       <p class="eyebrow">Para onde ir</p>
       <h2>Modos de jogo</h2>
+
+      <div id="mapa-entherya" class="chapter">
+        <img src="img/mapa_entherya.webp" alt="Mapa de Entherya: o castelo do Reino no centro, a Praia Leste e a Floresta Densa à esquerda, o deserto e as ruínas no alto, o Templo Elemental e os pinheiros na neve à direita" loading="lazy">
+        <div class="chapter-text">
+          <span class="tag">Novo · Modo História</span>
+          <h3>O Mapa de Entherya</h3>
+          <p>O Modo História agora começa num mapa do reino. A região onde você está brilha com o seu Herói em cima, as que você ainda não alcançou ficam sob a névoa e, a cada Capítulo concluído, o Herói viaja até a próxima região. Toque numa região para ver as etapas, jogar a próxima ou repetir as que já venceu. A Torre e a Dungeon abrem pelos portais do mapa.</p>
+          <p class="gain">Cada região concluída ganha a sua Crônica, contando o que aconteceu por lá. E repare na rosa dos ventos: em Entherya o Sul fica em cima, por isso a Praia Leste está à esquerda.</p>
+        </div>
+      </div>
+
+      <div id="capitulo5" class="chapter">
+        <img src="img/mapa_fabricaabandonada.webp" alt="A Fábrica Abandonada, cenário do Capítulo 5" loading="lazy">
+        <div class="chapter-text">
+          <span class="tag">Modo História · Capítulo 5</span>
+          <h3>A Fábrica Abandonada</h3>
+          <p>O rastro da Arca Primordial leva à velha fábrica do Reino, onde um dia se forjou todo o arsenal de Entherya. As fornalhas voltaram a arder e os geradores ligaram sozinhos: Fogo e Raio se alimentam um do outro pelos galpões, do Cão de Magma até o coração da fábrica, onde o Titã da Tempestade está preso com um raio no peito.</p>
+          <p class="gain">5 etapas de <a href="elementos/fogo.html">Fogo</a> e <a href="elementos/raio.html">Raio</a>, com Chefes do Nível 21 ao 25 e monstros reforçados. O capítulo mais desafiador até agora, feito para Heróis bem equipados.</p>
+        </div>
+      </div>
 
       <div id="capitulo4" class="chapter">
         <img src="img/cap4_chefe.webp" alt="O Arqueiro dispara uma flecha de Gelo contra o Ent Ancestral, Chefe do Capítulo 4 na Floresta Densa" loading="lazy">
@@ -361,22 +381,12 @@
         </div>
       </div>
 
-      <div id="capitulo3" class="chapter">
-        <img src="img/tela_lineup.webp" alt="Batalha na Mina de Metal Magnetizado contra o Urso das Montanhas, o Lince Tempestuoso e o Cão de Magma" loading="lazy">
-        <div class="chapter-text">
-          <span class="tag">Modo História · Capítulo 3</span>
-          <h3>A Mina de Metal Magnetizado</h3>
-          <p>Os tremores vêm de uma mina abandonada, onde o metal magnetizado faz as pedras flutuarem. Raios, magma e uma tempestade magnética separam os heróis do Guardião do Núcleo Terrestre, corrompido pela energia da Arca Primordial.</p>
-          <p class="gain">5 etapas, muitas falas novas dos heróis e um desafio de verdade no fim.</p>
-        </div>
-      </div>
-
       <div class="modes">
         <article class="mode">
           <img src="img/modo_historia.webp" alt="Modo História" loading="lazy">
           <div class="mode-body">
             <h3>Modo História</h3>
-            <p>Quatro Capítulos com cinco etapas cada, dos Arredores do Reino até o coração da Floresta Densa. Cada etapa é uma sequência de lutas que termina num Chefe, com falas de cada herói pelo caminho.</p>
+            <p>Cinco Capítulos com cinco etapas cada, dos Arredores do Reino até a Fábrica Abandonada, escolhidos no Mapa de Entherya. Cada etapa é uma sequência de lutas que termina num Chefe, com falas de cada herói pelo caminho.</p>
             <p class="gain">Prêmio especial na primeira vez que conclui cada etapa.</p>
           </div>
         </article>
@@ -394,6 +404,14 @@
             <h3>Torre</h3>
             <p>Suba andar por andar. Cada andar é uma única luta, difícil desde o começo. A cada 15 dias a Torre recomeça, com andares e prêmios novos. Cada ciclo é de um Herói, o da primeira tentativa; para trocar, use o botão Trocar Herói dentro da Torre.</p>
             <p class="gain">Os andares mais altos dão os equipamentos mais raros.</p>
+          </div>
+        </article>
+        <article class="mode">
+          <img src="img/modo_time.webp" alt="Batalha de Time" loading="lazy">
+          <div class="mode-body">
+            <h3>Batalha de Time</h3>
+            <p>Vença as fases em ordem. Cada fase diz quais Heróis podem lutar, um por luta, então você vai rodando os seus quatro Heróis. Os monstros são sorteados a cada entrada, e cada fase tem quatro versões diferentes que mudam a cada ciclo de 15 dias.</p>
+            <p class="gain">Cada fase vencida dá o prêmio uma vez por ciclo. 5 de Stamina por dia, e mais 3 com anúncios.</p>
           </div>
         </article>
         <article class="mode">
@@ -603,7 +621,7 @@
         </details>
         <details class="qa">
           <summary>Quais modos de jogo existem?</summary>
-          <p>Modo História (quatro Capítulos com Chefes), Jornada Aleatória, Torre (andares cada vez mais difíceis, que recomeçam a cada 15 dias) e Dungeon (um tabuleiro de dados com 60 casas que recomeça toda semana).</p>
+          <p>Modo História (cinco Capítulos com Chefes, escolhidos no Mapa de Entherya), Jornada Aleatória, Torre (andares cada vez mais difíceis, que recomeçam a cada 15 dias), Batalha de Time (fases em que você reveza os quatro Heróis) e Dungeon (um tabuleiro de dados com 60 casas que recomeça toda semana).</p>
         </details>
         <details class="qa">
           <summary>O jogo está em português?</summary>
