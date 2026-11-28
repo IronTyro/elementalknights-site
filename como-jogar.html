@@ -52,8 +52,8 @@
    {
     "@type": "HowToStep",
     "position": 4,
-    "name": "Como o dano é calculado",
-    "text": "Acerto contra Evasão, Bloqueio, Ataque vezes a porcentagem da habilidade menos a Defesa, Crítico dobra, e vantagem elemental +50% nas habilidades.",
+    "name": "O que decide cada golpe",
+    "text": "Acerto contra Evasão, Bloqueio, força do Ataque contra a Defesa do alvo, Crítico e vantagem elemental nas habilidades.",
     "url": "https://elementalknights.com.br/como-jogar.html"
    },
    {
@@ -159,7 +159,7 @@
       <li><a href="#basico"><span>1</span>O básico</a></li>
       <li><a href="#estrategia"><span>2</span>Estratégia Elemental</a></li>
       <li><a href="#batalha"><span>3</span>Como é uma batalha</a></li>
-      <li><a href="#dano"><span>4</span>Como o dano é calculado</a></li>
+      <li><a href="#dano"><span>4</span>O que decide cada golpe</a></li>
       <li><a href="#efeitos"><span>5</span>Efeitos especiais</a></li>
       <li><a href="#atributos"><span>6</span>Atributos</a></li>
       <li><a href="#evoluir"><span>7</span>Como evoluir</a></li>
@@ -274,20 +274,20 @@
   <section id="dano" class="band band-alt">
     <div class="wrap">
       <p class="eyebrow">Capítulo 4</p>
-      <h2>Como o dano é calculado</h2>
-      <p class="intro">Todo golpe direto passa por estas etapas, nesta ordem:</p>
+      <h2>O que decide cada golpe</h2>
+      <p class="intro">Todo golpe passa por estas etapas, nesta ordem:</p>
       <ol class="pipeline">
         <li><b>Acertou?</b><span>A <b>Evasão</b> de quem defende disputa com a <b>Precisão</b> de quem ataca. Quanto maior a vantagem de um sobre o outro, maior a chance de esquivar.</span></li>
         <li><b>Bloqueou?</b><span>A <b>Defesa</b> de quem defende disputa com o <b>Ataque</b> de quem ataca. Um Bloqueio anula o golpe inteiro.</span></li>
-        <li><b>Quanto doeu?</b><span>Ataque × a porcentagem da habilidade (o Ataque Básico é 100%), menos a Defesa do alvo. Todo golpe que acerta causa pelo menos 1 de dano.</span></li>
-        <li><b>Foi Crítico?</b><span>Com a <b>Chance de Crítico</b> (vinda de equipamentos e da Classe), o dano dobra.</span></li>
-        <li><b>Elemento</b><span>Nas <b>Habilidades</b>, Vantagem dá +50% de dano e Desvantagem tira 50%. O terreno soma +10% para os dois Elementos que ele favorece.</span></li>
+        <li><b>Quanto doeu?</b><span>Quanto mais forte o seu Ataque e a habilidade usada, e quanto menor a Defesa do alvo, maior o dano.</span></li>
+        <li><b>Foi Crítico?</b><span>Com a <b>Chance de Crítico</b> (vinda de equipamentos e da Classe), o golpe causa muito mais dano.</span></li>
+        <li><b>Elemento</b><span>Nas <b>Habilidades</b>, Vantagem aumenta o dano e Desvantagem diminui. O terreno também ajuda os dois Elementos que ele favorece.</span></li>
       </ol>
       <div class="matchup">
         <div class="mu mu-up"><img src="img/icone_ui_vantagem.webp" alt=""><p><b>Vantagem</b>Fogo › Gelo › Natureza › Terra › Raio › Água › Fogo</p></div>
-        <div class="mu mu-down"><img src="img/icone_ui_desvantagem.webp" alt=""><p><b>Desvantagem</b>Atacar quem vence o seu Elemento corta o dano das Habilidades pela metade.</p></div>
+        <div class="mu mu-down"><img src="img/icone_ui_desvantagem.webp" alt=""><p><b>Desvantagem</b>Atacar quem vence o seu Elemento diminui o dano das Habilidades.</p></div>
       </div>
-      <p class="note">Esquiva, Bloqueio e Crítico nunca passam de 50% de chance (a Esquiva da Ladra vai até 70%). O dano especial de habilidades e passivas também pode ser esquivado ou bloqueado. Danos contínuos, como Queimadura e Envenenamento, ignoram Defesa, Esquiva e Bloqueio, mas nunca são Críticos.</p>
+      <p class="note">Esquiva, Bloqueio e Crítico têm um limite, e a Ladra é quem mais esquiva. Danos contínuos, como Queimadura e Envenenamento, ignoram Defesa, Esquiva e Bloqueio, mas nunca são Críticos.</p>
     </div>
   </section>
 
@@ -296,7 +296,7 @@
     <div class="wrap">
       <p class="eyebrow">Capítulo 5</p>
       <h2>Efeitos especiais</h2>
-      <p class="intro">Cada Elemento tem um efeito especial. O Ataque Básico tem <b>10% de chance</b> de aplicá-lo, e muitas Ativas aplicam com certeza. Os efeitos têm intensidade de <b>I a V</b>: reaplicar sobe a intensidade e estende o tempo (20 s na primeira vez, +5 s a cada reaplicação, até 30 s).</p>
+      <p class="intro">Cada Elemento tem um efeito especial. O Ataque Básico às vezes aplica o efeito, e muitas Ativas aplicam com certeza. Reaplicar deixa o efeito mais forte e mais longo.</p>
       <ul class="status">
         <li style="--e:#ff6a3d"><img src="img/gema_fogo.webp" alt=""><div><h3><a href="elementos/fogo.html">Queimadura</a> <span>Fogo</span></h3><p>Dano contínuo que cresce com a intensidade. Nos níveis altos, também reduz o Ataque do alvo.</p></div></li>
         <li style="--e:#4aa3cf"><img src="img/gema_agua.webp" alt=""><div><h3><a href="elementos/agua.html">Lentidão</a> <span>Água</span></h3><p>Reduz a Velocidade: a Barra ATB do alvo enche mais devagar. Nos níveis altos, também reduz a Evasão.</p></div></li>
@@ -347,7 +347,7 @@
       <h2>Dicas para começar</h2>
       <ol class="tips">
         <li>Antes de cada jornada, veja o Elemento dos inimigos e entre com o Elemento que vence eles. Fugir da Desvantagem já faz muita diferença.</li>
-        <li>Prefira um Elemento que o terreno favorece: são mais 10% de dano e mais chance de efeito.</li>
+        <li>Prefira um Elemento que o terreno favorece: mais dano e mais chance de efeito.</li>
         <li>Não lute sempre com o mesmo Elemento. Ter Maestria em vários deixa você vestir mais peças e trocar de Elemento quando o inimigo pedir.</li>
         <li>Travou num Chefe? Volte a uma jornada que você já vence para juntar materiais e forjar peças melhores.</li>
         <li>Escolha um Capítulo para o Farm Offline e qual Herói recebe o XP: ele continua juntando recompensas enquanto você está fora.</li>

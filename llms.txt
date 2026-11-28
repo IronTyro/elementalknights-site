@@ -4,20 +4,20 @@
 
 ## O jogo
 - 4 Heróis por conta, um de cada Classe: Cavaleiro (Vida e Defesa), Arqueiro (Velocidade e Precisão), Maga (dano) e Ladra (Evasão). A troca é grátis, na Base, quando quiser. Cada Herói tem o próprio Nível, Pontos de Atributo, equipamentos, Sets e Estratégias; moedas, materiais, Gemas, Elixires, Mochila, Maestria e o Modo História são da conta.
-- 6 Elementos em roda — Fogo › Gelo › Natureza › Terra › Raio › Água › Fogo. Com vantagem, as habilidades causam +50% de dano; com desvantagem, −50%.
-- Cada Elemento tem um efeito especial com intensidade I–V: Queimadura (Fogo), Congelamento (Gelo), Envenenamento (Natureza), Abalo (Terra), Paralisia (Raio), Lentidão (Água).
+- 6 Elementos em roda — Fogo › Gelo › Natureza › Terra › Raio › Água › Fogo. Com vantagem, as habilidades causam mais dano; com desvantagem, menos.
+- Cada Elemento tem um efeito especial que se acumula: Queimadura (Fogo), Congelamento (Gelo), Envenenamento (Natureza), Abalo (Terra), Paralisia (Raio), Lentidão (Água).
 - Estratégia Elemental: para o Elemento escolhido, 2 Passivas e 3 Ativas (incluindo a Ultimate).
 - Batalha: barra ATB (azul) enche conforme a Velocidade; o herói usa a primeira habilidade da Fila (3 lugares) ou um Ataque Básico.
-- Modos: Modo História (5 Capítulos com Chefes, escolhidos no Mapa de Entherya, onde cada região concluída ganha uma Crônica; o Capítulo 5, na Fábrica Abandonada, é de Fogo e Raio e termina no Titã da Tempestade, Nível 25), Jornada Aleatória, Torre (reinicia a cada 15 dias), Batalha de Time (fases em ordem, cada uma com os Heróis permitidos; reinicia a cada 15 dias) e Dungeon (tabuleiro de dados com 60 casas, reinicia toda semana). Na Torre e na Dungeon, cada ciclo é de um Herói (o da primeira jogada); o botão Trocar Herói troca com um anúncio.
+- Modos: Modo História (5 Capítulos com Chefes, escolhidos no Mapa de Entherya, onde cada região concluída ganha uma Crônica; o Capítulo 5, na Fábrica Abandonada, é de Fogo e Raio e termina no Titã da Tempestade), Jornada Aleatória, Torre (reinicia a cada 15 dias), Batalha de Time (fases em ordem, cada uma com os Heróis permitidos; reinicia a cada 15 dias) e Dungeon (tabuleiro de dados com 60 casas, reinicia toda semana). Na Torre e na Dungeon, cada ciclo é de um Herói (o da primeira jogada); o botão Trocar Herói troca com um anúncio.
 - Baú da Dungeon: casas de Prêmio enchem o Baú e casas de Perda tiram dele (nunca abaixo de zero); o Baú mostra de que casa veio cada coisa e abre no fim do ciclo, ou antes com um anúncio.
-- Inventário com a aba Equipados (o que cada Herói veste e os Sets de cada Elemento) e Mochila de 30 espaços grátis, ampliável até 60 com Ouro.
+- Inventário com a aba Equipados (o que cada Herói veste e os Sets de cada Elemento) e Mochila ampliável com Ouro.
 - Batalhas 2x: na Base, um anúncio libera 1 hora de batalhas em velocidade dupla (botão 2X na luta).
 - Farm Offline: o jogador escolhe qual Herói recebe o XP. Ranking de Nível por Herói.
-- Mapas de Entherya: Arredores do Reino, Floresta Densa, Ruínas no Deserto, Praia Leste, Floresta de Pinheiros na Neve, Fábrica Abandonada, Mina de Metal Magnetizado. Cada mapa dá +10% de dano a dois Elementos.
-- Progressão: Nível e Pontos de atributo, Maestria por Elemento, equipamentos de Básico a Mítico (Forja da Yelena, Combinação, Mercado entre jogadores). Cada raridade pede um Nível mínimo: Comum 8, Incomum 18, Raro 30, Heroico 45, Épico 65, Lendário 85, Mítico 100.
+- Mapas de Entherya: Arredores do Reino, Floresta Densa, Ruínas no Deserto, Praia Leste, Floresta de Pinheiros na Neve, Fábrica Abandonada, Mina de Metal Magnetizado. Cada mapa favorece dois Elementos.
+- Progressão: Nível e Pontos de atributo, Maestria por Elemento, equipamentos de Básico a Mítico (Forja da Yelena, Combinação, Mercado entre jogadores).
 - Sets por Elemento: além do equipamento Geral, um set salvo para cada Elemento; antes da luta o jogador escolhe qual usar. Ao tocar numa peça, cada bônus é comparado com a equipada (▲ ▼ + −).
 - Refazer combinação: se a peça da Combinação não agradou, dá para trocá-la uma vez por outra da mesma raridade assistindo um anúncio.
-- Tier de equipamento (0 a 5): cada Tier aumenta o atributo principal num valor sorteado e pode oferecer outro atributo secundário; nos Tiers 4 e 5 sobe o Poder Elemental. Custa Prata, Massa Elemental (vem de reciclar peças e dos Chefes) e materiais.
+- Tier de equipamento: cada Tier deixa a peça mais forte e pode oferecer um atributo secundário; nos Tiers mais altos sobe o Poder Elemental. Custa Prata, Massa Elemental (vem de reciclar peças e dos Chefes) e materiais.
 - Caldeirão do Yarik, o Alquimista: Elixires de Maestria Pequenos, Médios e Grandes, um por vez.
 - Login Diário da Rainha Elysiana: um prêmio por dia de login, em sequência; o 7º é o Grande Prêmio. Também há Missões Diárias com o Baú do dia.
 - Trilha sonora original: música própria para cada tela, mapa, batalha, Chefe, Torre e Dungeon, além de sons para cada habilidade.
@@ -35,7 +35,7 @@
 - Terra: https://elementalknights.com.br/elementos/terra.html
 - Raio: https://elementalknights.com.br/elementos/raio.html
 - Água: https://elementalknights.com.br/elementos/agua.html
-- Versão completa para IA (todas as habilidades): https://elementalknights.com.br/llms-full.txt
+- Versão completa para IA (todos os Elementos): https://elementalknights.com.br/llms-full.txt
 - Google Play: https://play.google.com/store/apps/details?id=com.irontyro.elementalknights
 - Instagram (novidades): https://www.instagram.com/elementalknights/
 - Contato: irontyro.games@gmail.com
