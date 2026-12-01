@@ -671,3 +671,20 @@ svg.ig .dot { fill: currentColor; stroke: none; }
 a.soon { text-decoration: none; }
 a.soon:hover, a.soon:focus-visible { border-color: var(--gold-hi); }
 .closing .intro { margin-left: auto; margin-right: auto; }
+
+/* --- PC pela OMG Play (dez/2026) */
+.soon-pc { display: inline-flex; align-items: center; gap: 8px; }
+.soon-pc img { width: 18px; height: auto; }
+.pc-omg {
+  display: grid; grid-template-columns: 240px 1fr; gap: 28px; align-items: center;
+  margin: 40px auto 28px; max-width: 860px; padding: 26px 28px; text-align: left;
+  background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid #ff6f3c; border-radius: 14px;
+}
+.pc-omg-logo img { width: 100%; height: auto; }
+.pc-omg-text h3 { font-family: var(--display); margin: 2px 0 8px; font-size: 1.35rem; }
+.pc-omg-text p { margin: 0 0 14px; }
+.pc-omg-text .eyebrow { margin: 0; }
+@media (max-width: 700px) {
+  .pc-omg { grid-template-columns: 1fr; gap: 16px; padding: 20px 18px; }
+  .pc-omg-logo img { max-width: 220px; }
+}

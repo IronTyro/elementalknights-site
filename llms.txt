@@ -1,6 +1,6 @@
 # Elemental Knights
 
-> Elemental Knights é um RPG de estratégia para Android, gratuito, com batalhas em tempo real e visual em pixel art. Desenvolvido pela IronTyro (Brasil). Disponível em português e inglês. Está no teste fechado da Google Play, aberto a quem quiser jogar: entrar no grupo https://groups.google.com/g/elemental-knights-testadores com o Gmail da Play Store, tocar em "Tornar-se testador" em https://play.google.com/apps/testing/com.irontyro.elementalknights e instalar pela Google Play.
+> Elemental Knights é um RPG de estratégia para Android, gratuito, com batalhas em tempo real e visual em pixel art. Desenvolvido pela IronTyro (Brasil). Disponível em português e inglês. Está no teste fechado da Google Play, aberto a quem quiser jogar: entrar no grupo https://groups.google.com/g/elemental-knights-testadores com o Gmail da Play Store, tocar em "Tornar-se testador" em https://play.google.com/apps/testing/com.irontyro.elementalknights e instalar pela Google Play. No PC (Windows), o jogo está na OMG Play (https://www.omgplay.com.br), loja brasileira de jogos, com a mesma conta e o mesmo progresso do celular.
 
 ## O jogo
 - 4 Heróis por conta, um de cada Classe: Cavaleiro (Vida e Defesa), Arqueiro (Velocidade e Precisão), Maga (dano) e Ladra (Evasão). A troca é grátis, na Base, quando quiser. Cada Herói tem o próprio Nível, Pontos de Atributo, equipamentos, Sets e Estratégias; moedas, materiais, Gemas, Elixires, Mochila, Maestria e o Modo História são da conta.
@@ -37,5 +37,6 @@
 - Água: https://elementalknights.com.br/elementos/agua.html
 - Versão completa para IA (todos os Elementos): https://elementalknights.com.br/llms-full.txt
 - Google Play: https://play.google.com/store/apps/details?id=com.irontyro.elementalknights
+- PC (Windows) na OMG Play: https://www.omgplay.com.br
 - Instagram (novidades): https://www.instagram.com/elementalknights/
 - Contato: irontyro.games@gmail.com
