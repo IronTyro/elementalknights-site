@@ -118,7 +118,6 @@
     } else if (href.indexOf("play.google.com/apps/testing") >= 0) {
       ev("tester_step", { step: 2, link_location: loc });
     } else if (href.indexOf("play.google.com/store/apps") >= 0) {
-      ev("tester_step", { step: 3, link_location: loc });
       ev("play_store_click", { link_location: loc });
     } else if (href.indexOf("instagram.com") >= 0) {
       ev("social_click", { network: "instagram", link_location: loc });
