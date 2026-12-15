@@ -21,6 +21,45 @@
  *   faq_open         pergunta aberta (question)
  *   page_not_found   p\u00e1gina 404 (path)
  */
+/* Origem até a Play (15/12): quem chega com ?utm_source=... (ex.: bio do
+ * Instagram) leva essa etiqueta para o link da Google Play, no parâmetro
+ * "referrer". Assim a Play Console mostra de onde veio cada instalação.
+ * Sem etiqueta na entrada, vai utm_source=site. Vale para a visita toda
+ * (sessionStorage), mesmo trocando de página. Roda mesmo sem o GA. */
+(function () {
+  "use strict";
+  var KEY = "ek_utm", PLAY = "play.google.com/store/apps/details";
+  var tags = null;
+  try {
+    var q = new URLSearchParams(location.search);
+    if (q.get("utm_source")) {
+      tags = {};
+      ["utm_source", "utm_medium", "utm_campaign"].forEach(function (k) {
+        var v = q.get(k);
+        if (v) tags[k] = v.slice(0, 60);
+      });
+      sessionStorage.setItem(KEY, JSON.stringify(tags));
+    } else {
+      tags = JSON.parse(sessionStorage.getItem(KEY) || "null");
+    }
+  } catch (e) { tags = null; }
+  if (!tags) tags = { utm_source: "site", utm_medium: "referral" };
+  if (!tags.utm_medium) tags.utm_medium = "referral";
+  var parts = [];
+  for (var k in tags) parts.push(k + "=" + encodeURIComponent(tags[k]));
+  var ref = encodeURIComponent(parts.join("&"));
+
+  function tagLinks() {
+    document.querySelectorAll('a[href*="' + PLAY + '"]').forEach(function (a) {
+      var h = a.getAttribute("href");
+      if (h.indexOf("referrer=") >= 0) return;
+      a.setAttribute("href", h + (h.indexOf("?") >= 0 ? "&" : "?") + "referrer=" + ref);
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", tagLinks);
+  else tagLinks();
+})();
+
 (function () {
   "use strict";
   var GA_ID = "G-E24W9GQD96";
