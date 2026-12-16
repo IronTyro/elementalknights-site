@@ -13,7 +13,7 @@
  *   tester_step      passos do teste da Play (step 1 = grupo, 2 = p\u00e1gina do
  *                    teste, 3 = loja); o 3 é a conversão principal
  *   play_store_click qualquer link para a loja da Play (inclui o passo 3)
- *   social_click     Instagram / TikTok (network)
+ *   social_click     Instagram / TikTok / YouTube (network)
  *   contact_click    e-mail de contato
  *   section_view     seção do site que apareceu na tela (section = id)
  *   video_start / video_complete   vídeo de gameplay
@@ -162,6 +162,8 @@
       ev("social_click", { network: "instagram", link_location: loc });
     } else if (href.indexOf("tiktok.com") >= 0) {
       ev("social_click", { network: "tiktok", link_location: loc });
+    } else if (href.indexOf("youtube.com") >= 0) {
+      ev("social_click", { network: "youtube", link_location: loc });
     } else if (href.indexOf("mailto:") === 0) {
       ev("contact_click", { link_location: loc });
     }
